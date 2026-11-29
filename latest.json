@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T06:30:51Z",
+  "generated_at": "2026-11-29T06:30:51Z",
   "host": "nox-server",
   "versoes": {
     "forward": "841809404e814dc4",
@@ -10,16 +10,16 @@
     "forward_rotulo": "v3"
   },
   "regime": {
-    "data": "2026-11-27",
+    "data": "2026-11-28",
     "btc_vs_sma50": "abaixo",
     "btc_vs_sma200": "abaixo",
-    "var_20d_pct": -20.98,
-    "atr_pct": 5.02,
+    "var_20d_pct": -20.63,
+    "atr_pct": 4.86,
     "tendencia": "descida",
     "volatilidade": "alta"
   },
   "forward_ran": {
-    "ultima_corrida": "2026-11-28T06:15:51Z",
+    "ultima_corrida": "2026-11-29T06:15:51Z",
     "estado": "ok",
     "origem": "systemd",
     "correu_hoje": true
@@ -166,9 +166,9 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 2.0,
+          "semanas_decorridas": 2.1,
           "semanas_alvo": 8,
-          "progresso_semanas_pct": 25.0,
+          "progresso_semanas_pct": 26.8,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
@@ -179,8 +179,8 @@
       "B": {
         "setup": "B2",
         "data_inicio": "2026-11-14",
-        "ultimo_dia_processado": "2026-11-27",
-        "dias_processados": 14,
+        "ultimo_dia_processado": "2026-11-28",
+        "dias_processados": 15,
         "capital_inicial": 3000.0,
         "equity": 3000.0,
         "caixa": 3000.0,
@@ -215,9 +215,9 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 2.0,
+          "semanas_decorridas": 2.1,
           "semanas_alvo": 8,
-          "progresso_semanas_pct": 25.0,
+          "progresso_semanas_pct": 26.8,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
@@ -227,8 +227,8 @@
       "B-short": {
         "setup": "B3",
         "data_inicio": "2026-11-14",
-        "ultimo_dia_processado": "2026-11-27",
-        "dias_processados": 14,
+        "ultimo_dia_processado": "2026-11-28",
+        "dias_processados": 15,
         "capital_inicial": 3000.0,
         "equity": 3000.0,
         "caixa": 3000.0,
@@ -263,9 +263,9 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 2.0,
+          "semanas_decorridas": 2.1,
           "semanas_alvo": 8,
-          "progresso_semanas_pct": 25.0,
+          "progresso_semanas_pct": 26.8,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
@@ -280,8 +280,8 @@
         }
       }
     },
-    "avisos_total": 0,
-    "avisos_hoje": 0,
+    "avisos_total": 1,
+    "avisos_hoje": 1,
     "livros_novos": {
       "C1R": {
         "setup": "C1R",
@@ -361,7 +361,7 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 1.6,
+          "semanas_decorridas": 1.7,
           "semanas_alvo": null,
           "progresso_semanas_pct": null,
           "trades_alvo_por_setup": 30,
@@ -815,7 +815,7 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 1.6,
+          "semanas_decorridas": 1.7,
           "semanas_alvo": null,
           "progresso_semanas_pct": null,
           "trades_alvo_por_setup": 30,
@@ -882,10 +882,10 @@
     }
   },
   "recolha": {
-    "ultima_corrida": "2026-11-28T05:30:51Z",
-    "fim": "2026-11-28T05:51:26Z",
+    "ultima_corrida": "2026-11-29T05:30:51Z",
+    "fim": "2026-11-29T05:51:28Z",
     "estado": "concluida",
-    "modo": "incremental",
+    "modo": "completo",
     "correu_hoje": true,
     "systemd_resultado": "success",
     "ativos_total": 179,
@@ -894,7 +894,7 @@
     "falhas": 0,
     "ativos_falhados": [],
     "incompletos": 0,
-    "ok_com_avisos": 10
+    "ok_com_avisos": 11
   },
   "scanner": {
     "estado": "pausado",
@@ -926,5 +926,7 @@
     "idade_horas": null,
     "erro": "FileNotFoundError"
   },
-  "alertas": []
+  "alertas": [
+    "1 avisos novos no forward"
+  ]
 }
