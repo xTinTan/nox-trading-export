@@ -92,6 +92,62 @@ Só acrescentos. Nenhum campo existente mudou de nome ou significado.
 - `forward.avaliacao_c1r` conta os trades do C1R das duas versões (v2 e v3), como no pré-registo v3.
 - Na tabela de sinais, um candidato que não entra pela regra da abertura aparece como `rejeitado`, com motivo `abertura_abaixo_stop` ou `sem_d1` (sem vela do ativo na sessão seguinte).
 
+### `entra_proxima_abertura` — entradas previstas para a próxima abertura
+
+Só observação: as regras e as decisões do registo forward não mudam. Os livros `B`, `B-short` (em `forward.livros`), `C1R` e `C1R-placebo` (em `forward.livros_novos`) entram à abertura de D+1. O motor só regista as decisões sobre os sinais de D na corrida que processa a vela de D+1, ou seja, um dia depois da entrada. Este campo antecipa essas decisões com o estado registado até ao fecho de D. Usa as mesmas regras do motor (ordem, vagas, limite diário, máximo por grupo, ativo ocupado, tamanho, exposição, filtro SPY, paragem), aplicadas só para ler e calcular.
+
+| Campo | Descrição |
+|---|---|
+| `data_sinal` | D: último dia processado pelo livro. |
+| `data_entrada_prevista` | D+1: sessão NYSE seguinte (C1R e placebo) ou dia seguinte (cripto). |
+| `abertura_prevista_utc` | 09:30 de Nova Iorque em UTC (ações/ETFs) ou 00:00 UTC (cripto). |
+| `abertura_ja_ocorreu` | `true` se essa hora já passou quando o export foi gerado (na cripto é sempre o caso às 06:30). |
+| `estado` | `com_candidatos`, `sem_candidatos`, `vagas_cheias` (placebo com as vagas todas ocupadas: só suplentes), `filtro_spy_abaixo_sma200`, `paragem_drawdown`, `entrada_ao_fecho`, `arquivado`, `antes_do_inicio` ou `sem_dias_processados`. |
+| `entrada_estimada_com` | `fecho_D`: a abertura de D+1 ainda não existe, por isso a entrada é estimada com o fecho de D. |
+| `previstos_aceites` | Ativos que entram se a abertura real o permitir. |
+| `n_candidatos`, `motivos` | Total de candidatos e contagem por motivo de rejeição prevista. No placebo, `suplente_<motivo>` conta os suplentes. |
+| `max_posicoes`, `max_novos_dia`, `max_por_grupo` | Limites do livro. |
+| `capital_base_eur`, `risco_por_trade_eur`, `posicoes_abertas_n`, `vagas_livres`, `nocional_aberto_eur` | Capital usado para o tamanho e estado das vagas antes das entradas. No C1R inclui a Conta C partilhada. |
+| `regime_spy`, `drawdown_conta_c_pct` | Só no C1R e no placebo: filtro SPY de D e drawdown da Conta C ao fecho de D. |
+| `lista[]` | Candidatos por ordem de prioridade: ret20 decrescente no C1R, ordem sorteada no placebo, volume médio 20 d no B e no B-short. Tem no máximo 15; `lista_omitidos` diz quantos ficaram de fora (contam em `motivos`). |
+| `nota` | Como ler a previsão para o livro. |
+
+Campos de `lista[]`:
+
+- `ordem`, `ativo`, `grupo`, `fecho_D`, `atr14_D`; `ret20_pct` (C1R e placebo) ou `vol_usd20` (cripto).
+- `entrada_ref`: entrada estimada (o fecho de D).
+- `stop_ref`, `alvo_ref`:
+  - C1R: fecho − 1,5×ATR14 e fecho + 2×1,5×ATR14.
+  - B e B-short: stop e alvo da regra do setup, que não dependem da abertura.
+- `abertura_valida` `{min, max}`: intervalo de abertura em que a entrada se mantém.
+  - C1R: abertura acima de `stop_ref`.
+  - B: entre o stop e (alvo + 2×stop)/3.
+  - B-short: entre (alvo + 2×stop)/3 e o stop.
+- `stop_previsto`, `alvo_previsto`: com a entrada estimada. No C1R, os reais são abertura − 1,5×ATR14(D) e abertura + 2R.
+- `unidades_estimadas`, `nocional_estimado_eur`, `risco_eur_estimado`, `reduzido_por`.
+- `previsto`: `aceite`, `rejeitado` ou `suplente`.
+  - `suplente` só existe no placebo: o candidato entra se um aceite anterior ficar de fora à abertura.
+- `motivo`: `ativo_ocupado`, `max_posicoes`, `grupo`, `exposicao` ou `limite_diario`.
+  - Na cripto também pode ser `rr_abaixo_2`: há sinal, mas com a entrada estimada o alvo fica a menos de 2R. Este caso não chega à tabela de sinais do motor.
+
+A entrada real pode ser diferente da prevista:
+
+- No C1R não há entrada se a abertura ficar ≤ `stop_ref`. Nesse caso a vaga passa ao candidato seguinte que cumpra as regras.
+- O nocional e a exposição dependem do preço de abertura.
+
+Com a abertura real dada, a previsão é igual à decisão que o motor regista (verificado nos testes e com os dados de 01–02/12/2026).
+
+### `sinais_ultimo_dia` e `hoje_detalhe`
+
+- `forward.livros_novos.<livro>.sinais_ultimo_dia` são os sinais do último dia **já decidido** pelo motor.
+  - Com entrada à abertura (v3), é o penúltimo dia processado: os sinais do último estão em `entra_proxima_abertura`.
+  - Antes desta mudança mostrava o último dia com sinais registados. Por isso, com o filtro SPY desligado, podia mostrar sinais de há semanas.
+- Campos novos:
+  - `sinais_ultimo_dia_data`: o dia decidido.
+  - `sinais_ultimo_dia_motivo_vazio`: `null`, ou `filtro_spy_abaixo_sma200` / `paragem_drawdown` / `sem_sinais` quando a lista está vazia.
+  - `ultimo_dia_com_sinais`: o valor antigo.
+- `hoje` não muda: conta as decisões registadas na corrida de hoje. Com entrada à abertura, são decisões sobre sinais de dias anteriores, já executadas. Em cada livro, `hoje_detalhe.datas_sinal` e `hoje_detalhe.datas_entrada` dizem a que dias se referem.
+
 ### `a_aguardar` (desde 18/11/2026)
 
 Só acréscimo. Cada livro de `forward.livros` e de `forward.livros_novos` tem `a_aguardar`:
@@ -164,4 +220,4 @@ Com `estado = "pausado"` (pausa decidida, desde 2026-11-23: as hipóteses pré-r
 
 ## Alertas (regras)
 
-forward não correu hoje · forward falhou/recusou · código forward alterado · recolha não correu hoje · N ativos sem dados · N ativos falhados · container não saudável · scanner sem snapshots em 24 h · último backup falhou / sem integrity_check · backup com mais de 26 h (estes alertas do scanner e do backup não se aplicam com `scanner.estado = "pausado"`) · avisos novos no forward · regime: dados de BTC indisponíveis · funding B-short: API Hyperliquid indisponível / erro a calcular / sem dados para <símbolos>.
+forward não correu hoje · forward falhou/recusou · código forward alterado · recolha não correu hoje · N ativos sem dados · N ativos falhados · container não saudável · scanner sem snapshots em 24 h · último backup falhou / sem integrity_check · backup com mais de 26 h (estes alertas do scanner e do backup não se aplicam com `scanner.estado = "pausado"`) · avisos novos no forward · regime: dados de BTC indisponíveis · funding B-short: API Hyperliquid indisponível / erro a calcular / sem dados para <símbolos> · proxima abertura: erro em <livro>.
