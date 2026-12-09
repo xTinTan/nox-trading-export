@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T06:30:16Z",
+  "generated_at": "2026-12-09T06:30:16Z",
   "host": "nox-server",
   "versoes": {
     "forward": "841809404e814dc4",
@@ -10,16 +10,16 @@
     "forward_rotulo": "v3"
   },
   "regime": {
-    "data": "2026-12-07",
+    "data": "2026-12-08",
     "btc_vs_sma50": "abaixo",
     "btc_vs_sma200": "abaixo",
-    "var_20d_pct": -26.94,
-    "atr_pct": 8.16,
+    "var_20d_pct": -24.93,
+    "atr_pct": 7.89,
     "tendencia": "descida",
     "volatilidade": "alta"
   },
   "forward_ran": {
-    "ultima_corrida": "2026-12-08T06:15:16Z",
+    "ultima_corrida": "2026-12-09T06:15:16Z",
     "estado": "ok",
     "origem": "systemd",
     "correu_hoje": true
@@ -30,8 +30,8 @@
       "C": {
         "setup": "C1",
         "data_inicio": "2026-11-14",
-        "ultimo_dia_processado": "2026-12-07",
-        "dias_processados": 15,
+        "ultimo_dia_processado": "2026-12-08",
+        "dias_processados": 16,
         "capital_inicial": 5000.0,
         "equity": 4987.51,
         "caixa": 4987.51,
@@ -170,9 +170,9 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 3.4,
+          "semanas_decorridas": 3.6,
           "semanas_alvo": 8,
-          "progresso_semanas_pct": 42.9,
+          "progresso_semanas_pct": 44.6,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
@@ -183,8 +183,8 @@
       "B": {
         "setup": "B2",
         "data_inicio": "2026-11-14",
-        "ultimo_dia_processado": "2026-12-07",
-        "dias_processados": 24,
+        "ultimo_dia_processado": "2026-12-08",
+        "dias_processados": 25,
         "capital_inicial": 3000.0,
         "equity": 3000.0,
         "caixa": 3000.0,
@@ -223,17 +223,17 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 3.4,
+          "semanas_decorridas": 3.6,
           "semanas_alvo": 8,
-          "progresso_semanas_pct": 42.9,
+          "progresso_semanas_pct": 44.6,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
         "estado": "ativo",
         "entra_proxima_abertura": {
-          "data_sinal": "2026-12-07",
-          "data_entrada_prevista": "2026-12-08",
-          "abertura_prevista_utc": "2026-12-08T00:00:00Z",
+          "data_sinal": "2026-12-08",
+          "data_entrada_prevista": "2026-12-09",
+          "abertura_prevista_utc": "2026-12-09T00:00:00Z",
           "abertura_ja_ocorreu": true,
           "estado": "sem_candidatos",
           "entrada_estimada_com": "fecho_D",
@@ -257,14 +257,14 @@
       "B-short": {
         "setup": "B3",
         "data_inicio": "2026-11-14",
-        "ultimo_dia_processado": "2026-12-07",
-        "dias_processados": 24,
+        "ultimo_dia_processado": "2026-12-08",
+        "dias_processados": 25,
         "capital_inicial": 3000.0,
-        "equity": 3037.28,
+        "equity": 3025.71,
         "caixa": 2968.19,
-        "pnl_aberto": 69.09,
+        "pnl_aberto": 57.52,
         "nocional_aberto": 364.46,
-        "retorno_pct": 1.24,
+        "retorno_pct": 0.86,
         "posicoes_abertas": [
           {
             "ativo": "ZEC",
@@ -374,17 +374,17 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 3.4,
+          "semanas_decorridas": 3.6,
           "semanas_alvo": 8,
-          "progresso_semanas_pct": 42.9,
+          "progresso_semanas_pct": 44.6,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
         "estado": "ativo",
         "entra_proxima_abertura": {
-          "data_sinal": "2026-12-07",
-          "data_entrada_prevista": "2026-12-08",
-          "abertura_prevista_utc": "2026-12-08T00:00:00Z",
+          "data_sinal": "2026-12-08",
+          "data_entrada_prevista": "2026-12-09",
+          "abertura_prevista_utc": "2026-12-09T00:00:00Z",
           "abertura_ja_ocorreu": true,
           "estado": "com_candidatos",
           "entrada_estimada_com": "fecho_D",
@@ -399,17 +399,17 @@
           "lista": [
             {
               "ordem": 1,
-              "ativo": "ZEC",
-              "grupo": "cripto_privacidade",
-              "fecho_D": 740.37,
-              "atr14_D": 114.41913,
-              "vol_usd20": 46376337.04,
-              "entrada_ref": 740.37,
-              "stop_ref": 988.7592,
-              "alvo_ref": 681.89,
+              "ativo": "BTC",
+              "grupo": "cripto_major",
+              "fecho_D": 47285.0,
+              "atr14_D": 3730.58,
+              "vol_usd20": 428753715.17,
+              "entrada_ref": 47285.0,
+              "stop_ref": 60985.711,
+              "alvo_ref": 43027.7,
               "abertura_valida": {
-                "min": 886.46947,
-                "max": 988.7592
+                "min": 54999.708,
+                "max": 60985.711
               },
               "stop_previsto": null,
               "alvo_previsto": null,
@@ -422,17 +422,17 @@
             },
             {
               "ordem": 2,
-              "ativo": "TAO",
-              "grupo": "cripto_ia",
-              "fecho_D": 152.6773,
-              "atr14_D": 16.230705,
-              "vol_usd20": 5330569.68,
-              "entrada_ref": 152.6773,
-              "stop_ref": 189.13015,
-              "alvo_ref": 143.3886,
+              "ativo": "ETH",
+              "grupo": "cripto_major",
+              "fecho_D": 1428.13,
+              "atr14_D": 116.72734,
+              "vol_usd20": 89743679.89,
+              "entrada_ref": 1428.13,
+              "stop_ref": 1705.0327,
+              "alvo_ref": 1328.03,
               "abertura_valida": {
-                "min": 173.88296,
-                "max": 189.13015
+                "min": 1579.3652,
+                "max": 1705.0327
               },
               "stop_previsto": null,
               "alvo_previsto": null,
@@ -447,15 +447,15 @@
               "ordem": 3,
               "ativo": "DOGE",
               "grupo": "cripto_meme",
-              "fecho_D": 0.0485689,
-              "atr14_D": 0.0044498076,
-              "vol_usd20": 5282798.02,
-              "entrada_ref": 0.0485689,
-              "stop_ref": 0.061077267,
+              "fecho_D": 0.0485164,
+              "atr14_D": 0.0042420999,
+              "vol_usd20": 5324119.0,
+              "entrada_ref": 0.0485164,
+              "stop_ref": 0.060568335,
               "alvo_ref": 0.0445131,
               "abertura_valida": {
-                "min": 0.055555878,
-                "max": 0.061077267
+                "min": 0.05521659,
+                "max": 0.060568335
               },
               "stop_previsto": null,
               "alvo_previsto": null,
@@ -497,48 +497,36 @@
               "estado": "aberta",
               "data_entrada": "2026-12-05",
               "data_saida": null,
-              "horas": 78,
-              "horas_com_taxa": 78,
-              "funding_eur": 0.3047,
-              "funding_r": 0.0102,
-              "r_bruto": 2.27,
-              "r_liquido": 2.28
+              "horas": 102,
+              "horas_com_taxa": 102,
+              "funding_eur": 0.355,
+              "funding_r": 0.0118,
+              "r_bruto": 1.884,
+              "r_liquido": 1.896
             }
           ],
-          "total_eur": 0.53,
-          "total_r": 0.0176,
+          "total_eur": 0.58,
+          "total_r": 0.0193,
           "fonte": "hyperliquid",
           "sem_dados": []
         }
       }
     },
-    "avisos_total": 10,
+    "avisos_total": 11,
     "avisos_hoje": 1,
     "livros_novos": {
       "C1R": {
         "setup": "C1R",
         "data_inicio": "2026-11-17",
-        "ultimo_dia_processado": "2026-12-07",
-        "dias_processados": 14,
+        "ultimo_dia_processado": "2026-12-08",
+        "dias_processados": 15,
         "capital_inicial": 5000.0,
-        "equity": 5038.09,
-        "caixa": 4996.62,
-        "pnl_aberto": 41.47,
-        "nocional_aberto": 3330.01,
-        "retorno_pct": 0.76,
+        "equity": 5102.93,
+        "caixa": 5095.78,
+        "pnl_aberto": 7.15,
+        "nocional_aberto": 2285.67,
+        "retorno_pct": 2.06,
         "posicoes_abertas": [
-          {
-            "ativo": "REGN",
-            "setup": "C1R",
-            "direcao": "long",
-            "entrada": 957.76001,
-            "stop": 912.0275,
-            "alvo": 1049.225,
-            "data_sinal": "2026-11-17",
-            "data_entrada": "2026-11-17",
-            "versao": "v2",
-            "versao_id": "8af8a3dc0641ec70"
-          },
           {
             "ativo": "ANET",
             "setup": "C1R",
@@ -577,11 +565,11 @@
           }
         ],
         "trades_fechados": {
-          "n": 3,
-          "r_medio": -0.015,
-          "win_rate_pct": 33.3,
-          "resultado_liquido_eur": -1.72,
-          "custos_eur": 2.23,
+          "n": 4,
+          "r_medio": 0.483,
+          "win_rate_pct": 50.0,
+          "resultado_liquido_eur": 96.92,
+          "custos_eur": 3.32,
           "drawdown_max_eur": -103.49,
           "drawdown_max_pct": -2.07
         },
@@ -627,6 +615,20 @@
             "pnl_eur": 98.67,
             "versao": "v2",
             "versao_id": "8af8a3dc0641ec70"
+          },
+          {
+            "ativo": "REGN",
+            "setup": "C1R",
+            "direcao": "long",
+            "data_sinal": "2026-11-17",
+            "data_entrada": "2026-11-17",
+            "data_saida": "2026-12-08",
+            "motivo_saida": "alvo",
+            "dias": 14,
+            "r_liquido": 1.978,
+            "pnl_eur": 98.64,
+            "versao": "v2",
+            "versao_id": "8af8a3dc0641ec70"
           }
         ],
         "hoje": {
@@ -639,24 +641,24 @@
         },
         "desde_corrida_anterior": {
           "trades_abertos": 0,
-          "trades_fechados": 0
+          "trades_fechados": 1
         },
         "trades_por_setup": {
           "C1R": {
-            "fechados": 3,
-            "abertos": 4,
-            "progresso_trades_pct": 10.0
+            "fechados": 4,
+            "abertos": 3,
+            "progresso_trades_pct": 13.3
           }
         },
         "progresso": {
-          "semanas_decorridas": 3.0,
+          "semanas_decorridas": 3.1,
           "semanas_alvo": null,
           "progresso_semanas_pct": null,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
         "sinais_ultimo_dia": [],
-        "sinais_ultimo_dia_data": "2026-12-04",
+        "sinais_ultimo_dia_data": "2026-12-07",
         "sinais_ultimo_dia_motivo_vazio": "filtro_spy_abaixo_sma200",
         "ultimo_dia_com_sinais": "2026-12-03",
         "estado": "ativo",
@@ -666,9 +668,9 @@
         "entrada": "abertura_D1",
         "entrada_abertura_desde_sinal": "2026-11-23",
         "entra_proxima_abertura": {
-          "data_sinal": "2026-12-07",
-          "data_entrada_prevista": "2026-12-08",
-          "abertura_prevista_utc": "2026-12-08T14:30:00Z",
+          "data_sinal": "2026-12-08",
+          "data_entrada_prevista": "2026-12-09",
+          "abertura_prevista_utc": "2026-12-09T14:30:00Z",
           "abertura_ja_ocorreu": false,
           "estado": "filtro_spy_abaixo_sma200",
           "entrada_estimada_com": "fecho_D",
@@ -682,9 +684,9 @@
           "lista_omitidos": 0,
           "nota": "Previsao com o fecho de D como entrada (a abertura de D+1 ainda nao existe). Entrada real a abertura de D+1: nao entra se a abertura for <= stop_ref (fecho_D - 1,5xATR14 de D); stop real = abertura - 1,5xATR14 de D; alvo real = abertura + 2x(abertura - stop). O risco em EUR nao depende da abertura (salvo reducao por posicao maxima ou exposicao). Se um aceite previsto ficar de fora a abertura, a vaga passa ao seguinte da lista que cumpra as regras.",
           "regime_spy": {
-            "data": "2026-12-07",
-            "spy_fecho": 721.14001,
-            "spy_sma200": 734.8162,
+            "data": "2026-12-08",
+            "spy_fecho": 724.35999,
+            "spy_sma200": 735.02605,
             "acima": false
           },
           "drawdown_conta_c_pct": -2.21,
@@ -695,14 +697,14 @@
       "C1R-placebo": {
         "setup": "C1R-placebo",
         "data_inicio": "2026-11-17",
-        "ultimo_dia_processado": "2026-12-07",
-        "dias_processados": 14,
+        "ultimo_dia_processado": "2026-12-08",
+        "dias_processados": 15,
         "capital_inicial": 5000.0,
-        "equity": 4906.72,
+        "equity": 4898.9,
         "caixa": 4829.04,
-        "pnl_aberto": 77.68,
+        "pnl_aberto": 69.86,
         "nocional_aberto": 3505.28,
-        "retorno_pct": -1.87,
+        "retorno_pct": -2.02,
         "posicoes_abertas": [
           {
             "ativo": "INTC",
@@ -747,8 +749,8 @@
           "win_rate_pct": 0.0,
           "resultado_liquido_eur": -169.21,
           "custos_eur": 3.39,
-          "drawdown_max_eur": -111.67,
-          "drawdown_max_pct": -2.23
+          "drawdown_max_eur": -119.49,
+          "drawdown_max_pct": -2.38
         },
         "trades": [
           {
@@ -818,7 +820,7 @@
         },
         "desde_corrida_anterior": {
           "trades_abertos": 0,
-          "trades_fechados": 2
+          "trades_fechados": 0
         },
         "trades_por_setup": {
           "C1R-placebo": {
@@ -828,14 +830,14 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 3.0,
+          "semanas_decorridas": 3.1,
           "semanas_alvo": null,
           "progresso_semanas_pct": null,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
         "sinais_ultimo_dia": [],
-        "sinais_ultimo_dia_data": "2026-12-04",
+        "sinais_ultimo_dia_data": "2026-12-07",
         "sinais_ultimo_dia_motivo_vazio": "filtro_spy_abaixo_sma200",
         "ultimo_dia_com_sinais": "2026-12-03",
         "estado": "ativo",
@@ -845,9 +847,9 @@
         "entrada": "abertura_D1",
         "entrada_abertura_desde_sinal": "2026-11-23",
         "entra_proxima_abertura": {
-          "data_sinal": "2026-12-07",
-          "data_entrada_prevista": "2026-12-08",
-          "abertura_prevista_utc": "2026-12-08T14:30:00Z",
+          "data_sinal": "2026-12-08",
+          "data_entrada_prevista": "2026-12-09",
+          "abertura_prevista_utc": "2026-12-09T14:30:00Z",
           "abertura_ja_ocorreu": false,
           "estado": "filtro_spy_abaixo_sma200",
           "entrada_estimada_com": "fecho_D",
@@ -861,9 +863,9 @@
           "lista_omitidos": 0,
           "nota": "Ordem sorteada (seed e dia do sinal), sem sinal; mesmas regras de tamanho do C1R. O motor para ao 3.o aceite ou com as vagas cheias; 'suplente' = entra se um aceite anterior ficar de fora a abertura (abertura <= stop_ref).",
           "regime_spy": {
-            "data": "2026-12-07",
-            "spy_fecho": 721.14001,
-            "spy_sma200": 734.8162,
+            "data": "2026-12-08",
+            "spy_fecho": 724.35999,
+            "spy_sma200": 735.02605,
             "acima": false
           },
           "drawdown_conta_c_pct": -2.21,
@@ -874,38 +876,38 @@
     },
     "conta_c": {
       "capital_inicial": 5000.0,
-      "caixa": 4984.13,
-      "equity": 5025.6,
+      "caixa": 5083.29,
+      "equity": 5090.44,
       "pnl_c1": -12.49,
-      "pnl_c1r": 38.09,
-      "nocional_aberto": 3330.01,
+      "pnl_c1r": 102.93,
+      "nocional_aberto": 2285.67,
       "drawdown_pct": -2.21,
       "drawdown_limite_pct": 15.0,
       "paragem": false
     },
     "filtro_regime_spy": {
-      "data": "2026-12-07",
-      "spy_fecho": 721.14001,
-      "spy_sma200": 734.8162,
+      "data": "2026-12-08",
+      "spy_fecho": 724.35999,
+      "spy_sma200": 735.02605,
       "acima": false
     },
     "avaliacao_c1r": {
-      "trades_fechados": 3,
+      "trades_fechados": 4,
       "trades_alvo": 30,
       "pronta": false,
       "data_avaliacao": null,
-      "r_medio": -0.015,
+      "r_medio": 0.483,
       "ic90_lo": -1.011,
-      "ic90_hi": 0.483,
-      "r_medio_placebo": -1.022,
-      "retorno_c1r_pct": 1.26,
-      "retorno_spy_pct": -0.68,
+      "ic90_hi": 0.982,
+      "r_medio_placebo": -1.019,
+      "retorno_c1r_pct": 2.06,
+      "retorno_spy_pct": -1.2,
       "passa": null
     }
   },
   "recolha": {
-    "ultima_corrida": "2026-12-08T05:30:16Z",
-    "fim": "2026-12-08T05:50:51Z",
+    "ultima_corrida": "2026-12-09T05:30:16Z",
+    "fim": "2026-12-09T05:50:52Z",
     "estado": "concluida",
     "modo": "incremental",
     "correu_hoje": true,
