@@ -1,0 +1,1012 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-12T06:30:16Z",
+  "host": "nox-server",
+  "versoes": {
+    "forward": "841809404e814dc4",
+    "forward_codigo_integro": true,
+    "universe": "a7f3d9e45f11b7e4",
+    "scanner": "2026-11-14-correcao4",
+    "forward_rotulo": "v3"
+  },
+  "regime": {
+    "data": "2026-12-11",
+    "btc_vs_sma50": "abaixo",
+    "btc_vs_sma200": "abaixo",
+    "var_20d_pct": -21.89,
+    "atr_pct": 7.73,
+    "tendencia": "descida",
+    "volatilidade": "alta"
+  },
+  "forward_ran": {
+    "ultima_corrida": "2026-12-12T06:15:16Z",
+    "estado": "ok",
+    "origem": "systemd",
+    "correu_hoje": true
+  },
+  "forward": {
+    "data_inicio": "2026-11-14",
+    "livros": {
+      "C": {
+        "setup": "C1",
+        "data_inicio": "2026-11-14",
+        "ultimo_dia_processado": "2026-12-11",
+        "dias_processados": 19,
+        "capital_inicial": 5000.0,
+        "equity": 4987.51,
+        "caixa": 4987.51,
+        "pnl_aberto": 0.0,
+        "nocional_aberto": 0.0,
+        "retorno_pct": -0.25,
+        "posicoes_abertas": [],
+        "trades_fechados": {
+          "n": 1,
+          "r_medio": -1.927,
+          "win_rate_pct": 0.0,
+          "resultado_liquido_eur": -12.49,
+          "custos_eur": 0.99,
+          "drawdown_max_eur": -12.49,
+          "drawdown_max_pct": -0.25
+        },
+        "trades": [
+          {
+            "ativo": "XLV",
+            "setup": "C1",
+            "direcao": "long",
+            "data_sinal": "2026-11-16",
+            "data_entrada": "2026-11-16",
+            "data_saida": "2026-11-17",
+            "motivo_saida": "stop",
+            "dias": 1,
+            "r_liquido": -1.927,
+            "pnl_eur": -12.49,
+            "versao": "v1",
+            "versao_id": "67d076c7b7e08750",
+            "regime_entrada": {
+              "data": "2026-11-16",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": -19.79,
+              "atr_pct": 4.12,
+              "tendencia": "descida",
+              "volatilidade": "alta"
+            }
+          }
+        ],
+        "sinais": [
+          {
+            "data_sinal": "2026-11-16",
+            "ativo": "XLF",
+            "decisao": "rejeitado",
+            "motivo": "limite_diario",
+            "regime_entrada": {
+              "data": "2026-11-16",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": -19.79,
+              "atr_pct": 4.12,
+              "tendencia": "descida",
+              "volatilidade": "alta"
+            }
+          },
+          {
+            "data_sinal": "2026-11-16",
+            "ativo": "XLP",
+            "decisao": "rejeitado",
+            "motivo": "limite_diario",
+            "regime_entrada": {
+              "data": "2026-11-16",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": -19.79,
+              "atr_pct": 4.12,
+              "tendencia": "descida",
+              "volatilidade": "alta"
+            }
+          },
+          {
+            "data_sinal": "2026-11-16",
+            "ativo": "XLU",
+            "decisao": "rejeitado",
+            "motivo": "limite_diario",
+            "regime_entrada": {
+              "data": "2026-11-16",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": -19.79,
+              "atr_pct": 4.12,
+              "tendencia": "descida",
+              "volatilidade": "alta"
+            }
+          },
+          {
+            "data_sinal": "2026-11-16",
+            "ativo": "XLV",
+            "decisao": "aceite",
+            "motivo": null,
+            "regime_entrada": {
+              "data": "2026-11-16",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": -19.79,
+              "atr_pct": 4.12,
+              "tendencia": "descida",
+              "volatilidade": "alta"
+            }
+          },
+          {
+            "data_sinal": "2026-11-16",
+            "ativo": "XLY",
+            "decisao": "rejeitado",
+            "motivo": "limite_diario",
+            "regime_entrada": {
+              "data": "2026-11-16",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": -19.79,
+              "atr_pct": 4.12,
+              "tendencia": "descida",
+              "volatilidade": "alta"
+            }
+          }
+        ],
+        "hoje": {
+          "sinais_gerados": 0,
+          "sinais_aceites": 0
+        },
+        "hoje_detalhe": {
+          "datas_sinal": [],
+          "datas_entrada": []
+        },
+        "desde_corrida_anterior": {
+          "trades_abertos": 0,
+          "trades_fechados": 0
+        },
+        "trades_por_setup": {
+          "C1": {
+            "fechados": 1,
+            "abertos": 0,
+            "progresso_trades_pct": 3.3
+          }
+        },
+        "progresso": {
+          "semanas_decorridas": 4.0,
+          "semanas_alvo": 8,
+          "progresso_semanas_pct": 50.0,
+          "trades_alvo_por_setup": 30,
+          "criterios_cumpridos": false
+        },
+        "estado": "arquivado",
+        "arquivado_desde": "2026-11-17",
+        "a_aguardar": null
+      },
+      "B": {
+        "setup": "B2",
+        "data_inicio": "2026-11-14",
+        "ultimo_dia_processado": "2026-12-11",
+        "dias_processados": 28,
+        "capital_inicial": 3000.0,
+        "equity": 3000.0,
+        "caixa": 3000.0,
+        "pnl_aberto": 0.0,
+        "nocional_aberto": 0.0,
+        "retorno_pct": 0.0,
+        "posicoes_abertas": [],
+        "trades_fechados": {
+          "n": 0,
+          "r_medio": 0.0,
+          "win_rate_pct": 0.0,
+          "resultado_liquido_eur": 0.0,
+          "custos_eur": 0.0,
+          "drawdown_max_eur": 0.0,
+          "drawdown_max_pct": 0.0
+        },
+        "trades": [],
+        "sinais": [],
+        "hoje": {
+          "sinais_gerados": 0,
+          "sinais_aceites": 0
+        },
+        "hoje_detalhe": {
+          "datas_sinal": [],
+          "datas_entrada": []
+        },
+        "desde_corrida_anterior": {
+          "trades_abertos": 0,
+          "trades_fechados": 0
+        },
+        "trades_por_setup": {
+          "B2": {
+            "fechados": 0,
+            "abertos": 0,
+            "progresso_trades_pct": 0.0
+          }
+        },
+        "progresso": {
+          "semanas_decorridas": 4.0,
+          "semanas_alvo": 8,
+          "progresso_semanas_pct": 50.0,
+          "trades_alvo_por_setup": 30,
+          "criterios_cumpridos": false
+        },
+        "estado": "ativo",
+        "entra_proxima_abertura": {
+          "data_sinal": "2026-12-11",
+          "data_entrada_prevista": "2026-12-12",
+          "abertura_prevista_utc": "2026-12-12T00:00:00Z",
+          "abertura_ja_ocorreu": true,
+          "estado": "sem_candidatos",
+          "entrada_estimada_com": "fecho_D",
+          "previstos_aceites": [],
+          "n_candidatos": 0,
+          "motivos": {},
+          "max_posicoes": 4,
+          "max_novos_dia": 1,
+          "max_por_grupo": 2,
+          "lista": [],
+          "lista_omitidos": 0,
+          "nota": "Entrada a abertura de D+1 (00:00 UTC), ja ocorrida a hora do export; o forward regista-a na corrida seguinte. Previsao com o fecho de D como entrada. So entra se a abertura real ficar dentro de abertura_valida (risco > 0 e alvo a >= 2R); stop e alvo sao os da regra do setup e nao dependem da abertura.",
+          "capital_base_eur": 3000.0,
+          "risco_por_trade_eur": 30.0,
+          "posicoes_abertas_n": 0,
+          "nocional_aberto_eur": 0.0,
+          "vagas_livres": 4
+        },
+        "a_aguardar": null
+      },
+      "B-short": {
+        "setup": "B3",
+        "data_inicio": "2026-11-14",
+        "ultimo_dia_processado": "2026-12-11",
+        "dias_processados": 28,
+        "capital_inicial": 3000.0,
+        "equity": 3052.65,
+        "caixa": 2967.54,
+        "pnl_aberto": 85.12,
+        "nocional_aberto": 798.37,
+        "retorno_pct": 1.76,
+        "posicoes_abertas": [
+          {
+            "ativo": "ZEC",
+            "setup": "B3",
+            "direcao": "short",
+            "entrada": 913.56,
+            "stop": 988.7592,
+            "alvo": 681.89,
+            "data_sinal": "2026-12-04",
+            "data_entrada": "2026-12-05",
+            "versao": "v3",
+            "versao_id": "841809404e814dc4",
+            "regime_entrada": {
+              "data": "2026-12-04",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": -29.14,
+              "atr_pct": 8.26,
+              "tendencia": "descida",
+              "volatilidade": "alta"
+            }
+          },
+          {
+            "ativo": "XMR",
+            "setup": "B3",
+            "direcao": "short",
+            "entrada": 343.47,
+            "stop": 367.21695,
+            "alvo": 247.31,
+            "data_sinal": "2026-12-10",
+            "data_entrada": "2026-12-11",
+            "versao": "v3",
+            "versao_id": "841809404e814dc4",
+            "regime_entrada": {
+              "data": "2026-12-10",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": -20.3,
+              "atr_pct": 8.05,
+              "tendencia": "descida",
+              "volatilidade": "alta"
+            }
+          }
+        ],
+        "trades_fechados": {
+          "n": 1,
+          "r_medio": -1.042,
+          "win_rate_pct": 0.0,
+          "resultado_liquido_eur": -31.27,
+          "custos_eur": 1.27,
+          "drawdown_max_eur": -58.67,
+          "drawdown_max_pct": -1.94
+        },
+        "trades": [
+          {
+            "ativo": "ZEC",
+            "setup": "B3",
+            "direcao": "short",
+            "data_sinal": "2026-12-01",
+            "data_entrada": "2026-12-02",
+            "data_saida": "2026-12-03",
+            "motivo_saida": "stop",
+            "dias": 2,
+            "r_liquido": -1.042,
+            "pnl_eur": -31.27,
+            "versao": "v3",
+            "versao_id": "841809404e814dc4",
+            "regime_entrada": {
+              "data": "2026-12-01",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": -19.33,
+              "atr_pct": 4.73,
+              "tendencia": "descida",
+              "volatilidade": "alta"
+            }
+          }
+        ],
+        "sinais": [
+          {
+            "data_sinal": "2026-12-01",
+            "ativo": "ZEC",
+            "decisao": "aceite",
+            "motivo": null,
+            "regime_entrada": {
+              "data": "2026-12-01",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": -19.33,
+              "atr_pct": 4.73,
+              "tendencia": "descida",
+              "volatilidade": "alta"
+            }
+          },
+          {
+            "data_sinal": "2026-12-04",
+            "ativo": "ZEC",
+            "decisao": "aceite",
+            "motivo": null,
+            "regime_entrada": {
+              "data": "2026-12-04",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": -29.14,
+              "atr_pct": 8.26,
+              "tendencia": "descida",
+              "volatilidade": "alta"
+            }
+          },
+          {
+            "data_sinal": "2026-12-10",
+            "ativo": "XMR",
+            "decisao": "aceite",
+            "motivo": null,
+            "regime_entrada": {
+              "data": "2026-12-10",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": -20.3,
+              "atr_pct": 8.05,
+              "tendencia": "descida",
+              "volatilidade": "alta"
+            }
+          }
+        ],
+        "hoje": {
+          "sinais_gerados": 1,
+          "sinais_aceites": 1
+        },
+        "hoje_detalhe": {
+          "datas_sinal": [
+            "2026-12-10"
+          ],
+          "datas_entrada": [
+            "2026-12-11"
+          ]
+        },
+        "desde_corrida_anterior": {
+          "trades_abertos": 1,
+          "trades_fechados": 0
+        },
+        "trades_por_setup": {
+          "B3": {
+            "fechados": 1,
+            "abertos": 2,
+            "progresso_trades_pct": 3.3
+          }
+        },
+        "progresso": {
+          "semanas_decorridas": 4.0,
+          "semanas_alvo": 8,
+          "progresso_semanas_pct": 50.0,
+          "trades_alvo_por_setup": 30,
+          "criterios_cumpridos": false
+        },
+        "estado": "ativo",
+        "entra_proxima_abertura": {
+          "data_sinal": "2026-12-11",
+          "data_entrada_prevista": "2026-12-12",
+          "abertura_prevista_utc": "2026-12-12T00:00:00Z",
+          "abertura_ja_ocorreu": true,
+          "estado": "com_candidatos",
+          "entrada_estimada_com": "fecho_D",
+          "previstos_aceites": [],
+          "n_candidatos": 3,
+          "motivos": {
+            "ativo_ocupado": 1,
+            "rr_abaixo_2": 2
+          },
+          "max_posicoes": 4,
+          "max_novos_dia": 1,
+          "max_por_grupo": 2,
+          "lista": [
+            {
+              "ordem": 1,
+              "ativo": "XMR",
+              "grupo": "cripto_privacidade",
+              "fecho_D": 338.26,
+              "atr14_D": 43.202284,
+              "vol_usd20": 5613583.91,
+              "entrada_ref": 338.26,
+              "stop_ref": 367.21695,
+              "alvo_ref": 247.31,
+              "abertura_valida": {
+                "min": 327.24797,
+                "max": 367.21695
+              },
+              "stop_previsto": 367.21695,
+              "alvo_previsto": 247.31,
+              "unidades_estimadas": null,
+              "nocional_estimado_eur": null,
+              "risco_eur_estimado": null,
+              "reduzido_por": null,
+              "previsto": "rejeitado",
+              "motivo": "ativo_ocupado"
+            },
+            {
+              "ordem": 2,
+              "ativo": "ZEC",
+              "grupo": "cripto_privacidade",
+              "fecho_D": 716.7,
+              "atr14_D": 102.51863,
+              "vol_usd20": 42062599.82,
+              "entrada_ref": 716.7,
+              "stop_ref": 932.62995,
+              "alvo_ref": 681.89,
+              "abertura_valida": {
+                "min": 849.04997,
+                "max": 932.62995
+              },
+              "stop_previsto": null,
+              "alvo_previsto": null,
+              "unidades_estimadas": null,
+              "nocional_estimado_eur": null,
+              "risco_eur_estimado": null,
+              "reduzido_por": null,
+              "previsto": "rejeitado",
+              "motivo": "rr_abaixo_2"
+            },
+            {
+              "ordem": 3,
+              "ativo": "XRP",
+              "grupo": "cripto_pagamentos",
+              "fecho_D": 0.77409,
+              "atr14_D": 0.056899564,
+              "vol_usd20": 38930627.79,
+              "entrada_ref": 0.77409,
+              "stop_ref": 0.83817,
+              "alvo_ref": 0.73479,
+              "abertura_valida": {
+                "min": 0.80371,
+                "max": 0.83817
+              },
+              "stop_previsto": null,
+              "alvo_previsto": null,
+              "unidades_estimadas": null,
+              "nocional_estimado_eur": null,
+              "risco_eur_estimado": null,
+              "reduzido_por": null,
+              "previsto": "rejeitado",
+              "motivo": "rr_abaixo_2"
+            }
+          ],
+          "lista_omitidos": 0,
+          "nota": "Entrada a abertura de D+1 (00:00 UTC), ja ocorrida a hora do export; o forward regista-a na corrida seguinte. Previsao com o fecho de D como entrada. So entra se a abertura real ficar dentro de abertura_valida (risco > 0 e alvo a >= 2R); stop e alvo sao os da regra do setup e nao dependem da abertura.",
+          "capital_base_eur": 2967.54,
+          "risco_por_trade_eur": 30.0,
+          "posicoes_abertas_n": 2,
+          "nocional_aberto_eur": 798.37,
+          "vagas_livres": 2
+        },
+        "a_aguardar": null,
+        "funding": {
+          "por_posicao": [
+            {
+              "ativo": "ZEC",
+              "moeda_hyperliquid": "ZEC",
+              "estado": "fechada",
+              "data_entrada": "2026-12-02",
+              "data_saida": "2026-12-03",
+              "horas": 48,
+              "horas_com_taxa": 48,
+              "funding_eur": 0.2225,
+              "funding_r": 0.0074,
+              "r_bruto": -1.042,
+              "r_liquido": -1.035
+            },
+            {
+              "ativo": "ZEC",
+              "moeda_hyperliquid": "ZEC",
+              "estado": "aberta",
+              "data_entrada": "2026-12-05",
+              "data_saida": null,
+              "horas": 174,
+              "horas_com_taxa": 174,
+              "funding_eur": 0.5229,
+              "funding_r": 0.0174,
+              "r_bruto": 2.585,
+              "r_liquido": 2.603
+            },
+            {
+              "ativo": "XMR",
+              "moeda_hyperliquid": "XMR",
+              "estado": "aberta",
+              "data_entrada": "2026-12-11",
+              "data_saida": null,
+              "horas": 30,
+              "horas_com_taxa": 30,
+              "funding_eur": -0.1703,
+              "funding_r": -0.0057,
+              "r_bruto": 0.176,
+              "r_liquido": 0.171
+            }
+          ],
+          "total_eur": 0.58,
+          "total_r": 0.0192,
+          "fonte": "hyperliquid",
+          "sem_dados": []
+        }
+      }
+    },
+    "avisos_total": 14,
+    "avisos_hoje": 1,
+    "livros_novos": {
+      "C1R": {
+        "setup": "C1R",
+        "data_inicio": "2026-11-17",
+        "ultimo_dia_processado": "2026-12-11",
+        "dias_processados": 18,
+        "capital_inicial": 5000.0,
+        "equity": 5101.7,
+        "caixa": 5045.82,
+        "pnl_aberto": 55.88,
+        "nocional_aberto": 1027.39,
+        "retorno_pct": 2.03,
+        "posicoes_abertas": [
+          {
+            "ativo": "ANET",
+            "setup": "C1R",
+            "direcao": "long",
+            "entrada": 194.47,
+            "stop": 174.87412,
+            "alvo": 233.66176,
+            "data_sinal": "2026-12-01",
+            "data_entrada": "2026-12-02",
+            "versao": "v3",
+            "versao_id": "841809404e814dc4"
+          },
+          {
+            "ativo": "APP",
+            "setup": "C1R",
+            "direcao": "long",
+            "entrada": 398.0,
+            "stop": 361.83122,
+            "alvo": 470.33756,
+            "data_sinal": "2026-12-03",
+            "data_entrada": "2026-12-04",
+            "versao": "v3",
+            "versao_id": "841809404e814dc4"
+          }
+        ],
+        "trades_fechados": {
+          "n": 5,
+          "r_medio": 0.182,
+          "win_rate_pct": 40.0,
+          "resultado_liquido_eur": 46.33,
+          "custos_eur": 4.55,
+          "drawdown_max_eur": -103.49,
+          "drawdown_max_pct": -2.07
+        },
+        "trades": [
+          {
+            "ativo": "APP",
+            "setup": "C1R",
+            "direcao": "long",
+            "data_sinal": "2026-11-17",
+            "data_entrada": "2026-11-17",
+            "data_saida": "2026-11-20",
+            "motivo_saida": "stop",
+            "dias": 3,
+            "r_liquido": -1.012,
+            "pnl_eur": -50.46,
+            "versao": "v2",
+            "versao_id": "8af8a3dc0641ec70"
+          },
+          {
+            "ativo": "APP",
+            "setup": "C1R",
+            "direcao": "long",
+            "data_sinal": "2026-12-01",
+            "data_entrada": "2026-12-02",
+            "data_saida": "2026-12-03",
+            "motivo_saida": "stop",
+            "dias": 2,
+            "r_liquido": -1.011,
+            "pnl_eur": -49.92,
+            "versao": "v3",
+            "versao_id": "841809404e814dc4"
+          },
+          {
+            "ativo": "CMG",
+            "setup": "C1R",
+            "direcao": "long",
+            "data_sinal": "2026-11-17",
+            "data_entrada": "2026-11-17",
+            "data_saida": "2026-12-04",
+            "motivo_saida": "alvo",
+            "dias": 12,
+            "r_liquido": 1.978,
+            "pnl_eur": 98.67,
+            "versao": "v2",
+            "versao_id": "8af8a3dc0641ec70"
+          },
+          {
+            "ativo": "REGN",
+            "setup": "C1R",
+            "direcao": "long",
+            "data_sinal": "2026-11-17",
+            "data_entrada": "2026-11-17",
+            "data_saida": "2026-12-08",
+            "motivo_saida": "alvo",
+            "dias": 14,
+            "r_liquido": 1.978,
+            "pnl_eur": 98.64,
+            "versao": "v2",
+            "versao_id": "8af8a3dc0641ec70"
+          },
+          {
+            "ativo": "LOW",
+            "setup": "C1R",
+            "direcao": "long",
+            "data_sinal": "2026-12-01",
+            "data_entrada": "2026-12-02",
+            "data_saida": "2026-12-10",
+            "motivo_saida": "stop",
+            "dias": 7,
+            "r_liquido": -1.025,
+            "pnl_eur": -50.59,
+            "versao": "v3",
+            "versao_id": "841809404e814dc4"
+          }
+        ],
+        "hoje": {
+          "sinais_gerados": 0,
+          "sinais_aceites": 0
+        },
+        "hoje_detalhe": {
+          "datas_sinal": [],
+          "datas_entrada": []
+        },
+        "desde_corrida_anterior": {
+          "trades_abertos": 0,
+          "trades_fechados": 0
+        },
+        "trades_por_setup": {
+          "C1R": {
+            "fechados": 5,
+            "abertos": 2,
+            "progresso_trades_pct": 16.7
+          }
+        },
+        "progresso": {
+          "semanas_decorridas": 3.6,
+          "semanas_alvo": null,
+          "progresso_semanas_pct": null,
+          "trades_alvo_por_setup": 30,
+          "criterios_cumpridos": false
+        },
+        "sinais_ultimo_dia": [],
+        "sinais_ultimo_dia_data": "2026-12-10",
+        "sinais_ultimo_dia_motivo_vazio": "filtro_spy_abaixo_sma200",
+        "ultimo_dia_com_sinais": "2026-12-03",
+        "estado": "ativo",
+        "sombra": false,
+        "seed": null,
+        "universo_n": 150,
+        "entrada": "abertura_D1",
+        "entrada_abertura_desde_sinal": "2026-11-23",
+        "entra_proxima_abertura": {
+          "data_sinal": "2026-12-11",
+          "data_entrada_prevista": "2026-12-14",
+          "abertura_prevista_utc": "2026-12-14T14:30:00Z",
+          "abertura_ja_ocorreu": false,
+          "estado": "filtro_spy_abaixo_sma200",
+          "entrada_estimada_com": "fecho_D",
+          "previstos_aceites": [],
+          "n_candidatos": 0,
+          "motivos": {},
+          "max_posicoes": 5,
+          "max_novos_dia": 3,
+          "max_por_grupo": 2,
+          "lista": [],
+          "lista_omitidos": 0,
+          "nota": "Previsao com o fecho de D como entrada (a abertura de D+1 ainda nao existe). Entrada real a abertura de D+1: nao entra se a abertura for <= stop_ref (fecho_D - 1,5xATR14 de D); stop real = abertura - 1,5xATR14 de D; alvo real = abertura + 2x(abertura - stop). O risco em EUR nao depende da abertura (salvo reducao por posicao maxima ou exposicao). Se um aceite previsto ficar de fora a abertura, a vaga passa ao seguinte da lista que cumpra as regras.",
+          "regime_spy": {
+            "data": "2026-12-11",
+            "spy_fecho": 705.37,
+            "spy_sma200": 735.34515,
+            "acima": false
+          },
+          "drawdown_conta_c_pct": -2.21,
+          "vagas_livres": null
+        },
+        "a_aguardar": null
+      },
+      "C1R-placebo": {
+        "setup": "C1R-placebo",
+        "data_inicio": "2026-11-17",
+        "ultimo_dia_processado": "2026-12-11",
+        "dias_processados": 18,
+        "capital_inicial": 5000.0,
+        "equity": 4843.81,
+        "caixa": 4829.04,
+        "pnl_aberto": 14.77,
+        "nocional_aberto": 3505.28,
+        "retorno_pct": -3.12,
+        "posicoes_abertas": [
+          {
+            "ativo": "INTC",
+            "setup": "C1R-placebo",
+            "direcao": "long",
+            "entrada": 55.17,
+            "stop": 46.969752,
+            "alvo": 71.570496,
+            "data_sinal": "2026-11-17",
+            "data_entrada": "2026-11-17",
+            "versao": "v2",
+            "versao_id": "8af8a3dc0641ec70"
+          },
+          {
+            "ativo": "MCD",
+            "setup": "C1R-placebo",
+            "direcao": "long",
+            "entrada": 275.82001,
+            "stop": 266.30766,
+            "alvo": 294.8447,
+            "data_sinal": "2026-11-17",
+            "data_entrada": "2026-11-17",
+            "versao": "v2",
+            "versao_id": "8af8a3dc0641ec70"
+          },
+          {
+            "ativo": "XLV",
+            "setup": "C1R-placebo",
+            "direcao": "long",
+            "entrada": 182.00999,
+            "stop": 176.77175,
+            "alvo": 192.48649,
+            "data_sinal": "2026-12-01",
+            "data_entrada": "2026-12-02",
+            "versao": "v3",
+            "versao_id": "841809404e814dc4"
+          }
+        ],
+        "trades_fechados": {
+          "n": 4,
+          "r_medio": -1.019,
+          "win_rate_pct": 0.0,
+          "resultado_liquido_eur": -169.21,
+          "custos_eur": 3.39,
+          "drawdown_max_eur": -183.85,
+          "drawdown_max_pct": -3.66
+        },
+        "trades": [
+          {
+            "ativo": "NFLX",
+            "setup": "C1R-placebo",
+            "direcao": "long",
+            "data_sinal": "2026-11-17",
+            "data_entrada": "2026-11-17",
+            "data_saida": "2026-11-20",
+            "motivo_saida": "stop",
+            "dias": 3,
+            "r_liquido": -1.02,
+            "pnl_eur": -50.99,
+            "versao": "v2",
+            "versao_id": "8af8a3dc0641ec70"
+          },
+          {
+            "ativo": "ABT",
+            "setup": "C1R-placebo",
+            "direcao": "long",
+            "data_sinal": "2026-12-01",
+            "data_entrada": "2026-12-02",
+            "data_saida": "2026-12-03",
+            "motivo_saida": "stop",
+            "dias": 2,
+            "r_liquido": -1.024,
+            "pnl_eur": -50.67,
+            "versao": "v3",
+            "versao_id": "841809404e814dc4"
+          },
+          {
+            "ativo": "APH",
+            "setup": "C1R-placebo",
+            "direcao": "long",
+            "data_sinal": "2026-12-01",
+            "data_entrada": "2026-12-02",
+            "data_saida": "2026-12-07",
+            "motivo_saida": "stop",
+            "dias": 4,
+            "r_liquido": -1.012,
+            "pnl_eur": -17.59,
+            "versao": "v3",
+            "versao_id": "841809404e814dc4"
+          },
+          {
+            "ativo": "BX",
+            "setup": "C1R-placebo",
+            "direcao": "long",
+            "data_sinal": "2026-12-03",
+            "data_entrada": "2026-12-04",
+            "data_saida": "2026-12-07",
+            "motivo_saida": "stop",
+            "dias": 2,
+            "r_liquido": -1.02,
+            "pnl_eur": -49.95,
+            "versao": "v3",
+            "versao_id": "841809404e814dc4"
+          }
+        ],
+        "hoje": {
+          "sinais_gerados": 0,
+          "sinais_aceites": 0
+        },
+        "hoje_detalhe": {
+          "datas_sinal": [],
+          "datas_entrada": []
+        },
+        "desde_corrida_anterior": {
+          "trades_abertos": 0,
+          "trades_fechados": 0
+        },
+        "trades_por_setup": {
+          "C1R-placebo": {
+            "fechados": 4,
+            "abertos": 3,
+            "progresso_trades_pct": 13.3
+          }
+        },
+        "progresso": {
+          "semanas_decorridas": 3.6,
+          "semanas_alvo": null,
+          "progresso_semanas_pct": null,
+          "trades_alvo_por_setup": 30,
+          "criterios_cumpridos": false
+        },
+        "sinais_ultimo_dia": [],
+        "sinais_ultimo_dia_data": "2026-12-10",
+        "sinais_ultimo_dia_motivo_vazio": "filtro_spy_abaixo_sma200",
+        "ultimo_dia_com_sinais": "2026-12-03",
+        "estado": "ativo",
+        "sombra": true,
+        "seed": 20261117,
+        "universo_n": 150,
+        "entrada": "abertura_D1",
+        "entrada_abertura_desde_sinal": "2026-11-23",
+        "entra_proxima_abertura": {
+          "data_sinal": "2026-12-11",
+          "data_entrada_prevista": "2026-12-14",
+          "abertura_prevista_utc": "2026-12-14T14:30:00Z",
+          "abertura_ja_ocorreu": false,
+          "estado": "filtro_spy_abaixo_sma200",
+          "entrada_estimada_com": "fecho_D",
+          "previstos_aceites": [],
+          "n_candidatos": 0,
+          "motivos": {},
+          "max_posicoes": 5,
+          "max_novos_dia": 3,
+          "max_por_grupo": 2,
+          "lista": [],
+          "lista_omitidos": 0,
+          "nota": "Ordem sorteada (seed e dia do sinal), sem sinal; mesmas regras de tamanho do C1R. O motor para ao 3.o aceite ou com as vagas cheias; 'suplente' = entra se um aceite anterior ficar de fora a abertura (abertura <= stop_ref).",
+          "regime_spy": {
+            "data": "2026-12-11",
+            "spy_fecho": 705.37,
+            "spy_sma200": 735.34515,
+            "acima": false
+          },
+          "drawdown_conta_c_pct": -2.21,
+          "vagas_livres": null
+        },
+        "a_aguardar": null
+      }
+    },
+    "conta_c": {
+      "capital_inicial": 5000.0,
+      "caixa": 5033.33,
+      "equity": 5089.21,
+      "pnl_c1": -12.49,
+      "pnl_c1r": 101.7,
+      "nocional_aberto": 1027.39,
+      "drawdown_pct": -2.21,
+      "drawdown_limite_pct": 15.0,
+      "paragem": false
+    },
+    "filtro_regime_spy": {
+      "data": "2026-12-11",
+      "spy_fecho": 705.37,
+      "spy_sma200": 735.34515,
+      "acima": false
+    },
+    "avaliacao_c1r": {
+      "trades_fechados": 5,
+      "trades_alvo": 30,
+      "pronta": false,
+      "data_avaliacao": null,
+      "r_medio": 0.182,
+      "ic90_lo": -1.018,
+      "ic90_hi": 0.982,
+      "r_medio_placebo": -1.019,
+      "retorno_c1r_pct": 1.68,
+      "retorno_spy_pct": -4.05,
+      "passa": null
+    }
+  },
+  "recolha": {
+    "ultima_corrida": "2026-12-12T05:30:16Z",
+    "fim": "2026-12-12T05:50:51Z",
+    "estado": "concluida",
+    "modo": "incremental",
+    "correu_hoje": true,
+    "systemd_resultado": "success",
+    "ativos_total": 179,
+    "ativos_com_dados_de_ontem": 179,
+    "ativos_desatualizados": [],
+    "falhas": 0,
+    "ativos_falhados": [],
+    "incompletos": 0,
+    "ok_com_avisos": 10
+  },
+  "scanner": {
+    "estado": "pausado",
+    "pausado_desde": "2026-11-23",
+    "motivo_pausa": "hipoteses pre-registadas chumbaram; Conta A pausada; base arquivada",
+    "container_estado": "exited",
+    "container_saude": "unhealthy",
+    "container_saudavel": false,
+    "tamanho_db_mb": null,
+    "snapshots_24h": null,
+    "tokens_vistos": null,
+    "tokens_24h": null,
+    "quote_budget_esgotado_24h": null,
+    "checkpoints_extra_24h": {
+      "15m": 0,
+      "30m": 0,
+      "2h": 0,
+      "4h": 0
+    },
+    "checkpoints_extra_saltados_24h": 0,
+    "checkpoints_extra_24h_total": 0
+  },
+  "backup": {
+    "estado": "pausado",
+    "pausado_desde": "2026-11-23",
+    "ultima_linha_em": null,
+    "resultado": null,
+    "integrity_check_ok": false,
+    "idade_horas": null,
+    "erro": "FileNotFoundError"
+  },
+  "alertas": [
+    "1 avisos novos no forward"
+  ]
+}
