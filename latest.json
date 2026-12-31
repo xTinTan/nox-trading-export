@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T06:30:12Z",
+  "generated_at": "2026-12-31T06:30:12Z",
   "host": "nox-server",
   "versoes": {
     "forward": "841809404e814dc4",
@@ -10,16 +10,16 @@
     "forward_rotulo": "v3"
   },
   "regime": {
-    "data": "2026-12-29",
+    "data": "2026-12-30",
     "btc_vs_sma50": "abaixo",
     "btc_vs_sma200": "abaixo",
-    "var_20d_pct": -4.77,
-    "atr_pct": 5.31,
-    "tendencia": "descida",
+    "var_20d_pct": 6.57,
+    "atr_pct": 5.1,
+    "tendencia": "lateral",
     "volatilidade": "alta"
   },
   "forward_ran": {
-    "ultima_corrida": "2026-12-30T06:15:12Z",
+    "ultima_corrida": "2026-12-31T06:15:12Z",
     "estado": "ok",
     "origem": "systemd",
     "correu_hoje": true
@@ -30,8 +30,8 @@
       "C": {
         "setup": "C1",
         "data_inicio": "2026-11-14",
-        "ultimo_dia_processado": "2026-12-29",
-        "dias_processados": 30,
+        "ultimo_dia_processado": "2026-12-30",
+        "dias_processados": 31,
         "capital_inicial": 5000.0,
         "equity": 4987.51,
         "caixa": 4987.51,
@@ -170,9 +170,9 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 6.6,
+          "semanas_decorridas": 6.7,
           "semanas_alvo": 8,
-          "progresso_semanas_pct": 82.1,
+          "progresso_semanas_pct": 83.9,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
@@ -183,8 +183,8 @@
       "B": {
         "setup": "B2",
         "data_inicio": "2026-11-14",
-        "ultimo_dia_processado": "2026-12-29",
-        "dias_processados": 46,
+        "ultimo_dia_processado": "2026-12-30",
+        "dias_processados": 47,
         "capital_inicial": 3000.0,
         "equity": 3000.0,
         "caixa": 3000.0,
@@ -223,27 +223,53 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 6.6,
+          "semanas_decorridas": 6.7,
           "semanas_alvo": 8,
-          "progresso_semanas_pct": 82.1,
+          "progresso_semanas_pct": 83.9,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
         "estado": "ativo",
         "entra_proxima_abertura": {
-          "data_sinal": "2026-12-29",
-          "data_entrada_prevista": "2026-12-30",
-          "abertura_prevista_utc": "2026-12-30T00:00:00Z",
+          "data_sinal": "2026-12-30",
+          "data_entrada_prevista": "2026-12-31",
+          "abertura_prevista_utc": "2026-12-31T00:00:00Z",
           "abertura_ja_ocorreu": true,
-          "estado": "sem_candidatos",
+          "estado": "com_candidatos",
           "entrada_estimada_com": "fecho_D",
           "previstos_aceites": [],
-          "n_candidatos": 0,
-          "motivos": {},
+          "n_candidatos": 1,
+          "motivos": {
+            "rr_abaixo_2": 1
+          },
           "max_posicoes": 4,
           "max_novos_dia": 1,
           "max_por_grupo": 2,
-          "lista": [],
+          "lista": [
+            {
+              "ordem": 1,
+              "ativo": "HYPE",
+              "grupo": "cripto_defi_infra",
+              "fecho_D": 66.17,
+              "atr14_D": 3.9065492,
+              "vol_usd20": 9529328.31,
+              "entrada_ref": 66.17,
+              "stop_ref": 63.1825,
+              "alvo_ref": 70.33,
+              "abertura_valida": {
+                "min": 63.1825,
+                "max": 65.565
+              },
+              "stop_previsto": null,
+              "alvo_previsto": null,
+              "unidades_estimadas": null,
+              "nocional_estimado_eur": null,
+              "risco_eur_estimado": null,
+              "reduzido_por": null,
+              "previsto": "rejeitado",
+              "motivo": "rr_abaixo_2"
+            }
+          ],
           "lista_omitidos": 0,
           "nota": "Entrada a abertura de D+1 (00:00 UTC), ja ocorrida a hora do export; o forward regista-a na corrida seguinte. Previsao com o fecho de D como entrada. So entra se a abertura real ficar dentro de abertura_valida (risco > 0 e alvo a >= 2R); stop e alvo sao os da regra do setup e nao dependem da abertura.",
           "capital_base_eur": 3000.0,
@@ -257,14 +283,14 @@
       "B-short": {
         "setup": "B3",
         "data_inicio": "2026-11-14",
-        "ultimo_dia_processado": "2026-12-29",
-        "dias_processados": 46,
+        "ultimo_dia_processado": "2026-12-30",
+        "dias_processados": 47,
         "capital_inicial": 3000.0,
-        "equity": 2968.15,
+        "equity": 2912.57,
         "caixa": 2899.32,
-        "pnl_aberto": 68.83,
+        "pnl_aberto": 13.26,
         "nocional_aberto": 1740.08,
-        "retorno_pct": -1.06,
+        "retorno_pct": -2.91,
         "posicoes_abertas": [
           {
             "ativo": "LTC",
@@ -910,13 +936,11 @@
           }
         ],
         "hoje": {
-          "sinais_gerados": 1,
+          "sinais_gerados": 0,
           "sinais_aceites": 0
         },
         "hoje_detalhe": {
-          "datas_sinal": [
-            "2026-12-28"
-          ],
+          "datas_sinal": [],
           "datas_entrada": []
         },
         "desde_corrida_anterior": {
@@ -931,24 +955,24 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 6.6,
+          "semanas_decorridas": 6.7,
           "semanas_alvo": 8,
-          "progresso_semanas_pct": 82.1,
+          "progresso_semanas_pct": 83.9,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
         "estado": "ativo",
         "entra_proxima_abertura": {
-          "data_sinal": "2026-12-29",
-          "data_entrada_prevista": "2026-12-30",
-          "abertura_prevista_utc": "2026-12-30T00:00:00Z",
+          "data_sinal": "2026-12-30",
+          "data_entrada_prevista": "2026-12-31",
+          "abertura_prevista_utc": "2026-12-31T00:00:00Z",
           "abertura_ja_ocorreu": true,
           "estado": "com_candidatos",
           "entrada_estimada_com": "fecho_D",
           "previstos_aceites": [],
-          "n_candidatos": 4,
+          "n_candidatos": 1,
           "motivos": {
-            "rr_abaixo_2": 4
+            "rr_abaixo_2": 1
           },
           "max_posicoes": 4,
           "max_novos_dia": 1,
@@ -956,86 +980,17 @@
           "lista": [
             {
               "ordem": 1,
-              "ativo": "BTC",
-              "grupo": "cripto_major",
-              "fecho_D": 48023.0,
-              "atr14_D": 2551.065,
-              "vol_usd20": 238768089.92,
-              "entrada_ref": 48023.0,
-              "stop_ref": 51596.7,
-              "alvo_ref": 43980.8,
+              "ativo": "TAO",
+              "grupo": "cripto_ia",
+              "fecho_D": 156.9676,
+              "atr14_D": 13.424898,
+              "vol_usd20": 5162361.31,
+              "entrada_ref": 156.9676,
+              "stop_ref": 191.77038,
+              "alvo_ref": 144.334,
               "abertura_valida": {
-                "min": 49058.067,
-                "max": 51596.7
-              },
-              "stop_previsto": null,
-              "alvo_previsto": null,
-              "unidades_estimadas": null,
-              "nocional_estimado_eur": null,
-              "risco_eur_estimado": null,
-              "reduzido_por": null,
-              "previsto": "rejeitado",
-              "motivo": "rr_abaixo_2"
-            },
-            {
-              "ordem": 2,
-              "ativo": "ETH",
-              "grupo": "cripto_major",
-              "fecho_D": 1536.01,
-              "atr14_D": 87.427411,
-              "vol_usd20": 63146533.33,
-              "entrada_ref": 1536.01,
-              "stop_ref": 1633.5471,
-              "alvo_ref": 1358.81,
-              "abertura_valida": {
-                "min": 1541.9681,
-                "max": 1633.5471
-              },
-              "stop_previsto": null,
-              "alvo_previsto": null,
-              "unidades_estimadas": null,
-              "nocional_estimado_eur": null,
-              "risco_eur_estimado": null,
-              "reduzido_por": null,
-              "previsto": "rejeitado",
-              "motivo": "rr_abaixo_2"
-            },
-            {
-              "ordem": 3,
-              "ativo": "SOL",
-              "grupo": "cripto_major",
-              "fecho_D": 59.3,
-              "atr14_D": 3.3809349,
-              "vol_usd20": 21876211.63,
-              "entrada_ref": 59.3,
-              "stop_ref": 62.96325,
-              "alvo_ref": 54.15,
-              "abertura_valida": {
-                "min": 60.0255,
-                "max": 62.96325
-              },
-              "stop_previsto": null,
-              "alvo_previsto": null,
-              "unidades_estimadas": null,
-              "nocional_estimado_eur": null,
-              "risco_eur_estimado": null,
-              "reduzido_por": null,
-              "previsto": "rejeitado",
-              "motivo": "rr_abaixo_2"
-            },
-            {
-              "ordem": 4,
-              "ativo": "HYPE",
-              "grupo": "cripto_defi_infra",
-              "fecho_D": 64.79,
-              "atr14_D": 4.0424376,
-              "vol_usd20": 9689756.21,
-              "entrada_ref": 64.79,
-              "stop_ref": 71.28465,
-              "alvo_ref": 59.26,
-              "abertura_valida": {
-                "min": 67.276433,
-                "max": 71.28465
+                "min": 175.95825,
+                "max": 191.77038
               },
               "stop_previsto": null,
               "alvo_previsto": null,
@@ -1155,12 +1110,12 @@
               "estado": "aberta",
               "data_entrada": "2026-12-24",
               "data_saida": null,
-              "horas": 150,
-              "horas_com_taxa": 150,
-              "funding_eur": 0.7254,
-              "funding_r": 0.0242,
-              "r_bruto": 1.201,
-              "r_liquido": 1.226
+              "horas": 174,
+              "horas_com_taxa": 174,
+              "funding_eur": 0.89,
+              "funding_r": 0.0297,
+              "r_bruto": 0.859,
+              "r_liquido": 0.889
             },
             {
               "ativo": "BTC",
@@ -1168,12 +1123,12 @@
               "estado": "aberta",
               "data_entrada": "2026-12-27",
               "data_saida": null,
-              "horas": 78,
-              "horas_com_taxa": 78,
-              "funding_eur": 0.5953,
-              "funding_r": 0.0198,
-              "r_bruto": 0.491,
-              "r_liquido": 0.511
+              "horas": 102,
+              "horas_com_taxa": 102,
+              "funding_eur": 0.7883,
+              "funding_r": 0.0263,
+              "r_bruto": -0.346,
+              "r_liquido": -0.32
             },
             {
               "ativo": "ETH",
@@ -1181,16 +1136,16 @@
               "estado": "aberta",
               "data_entrada": "2026-12-28",
               "data_saida": null,
-              "horas": 54,
-              "horas_com_taxa": 54,
-              "funding_eur": 0.2365,
-              "funding_r": 0.0122,
-              "r_bruto": 0.669,
-              "r_liquido": 0.682
+              "horas": 78,
+              "horas_com_taxa": 78,
+              "funding_eur": 0.3992,
+              "funding_r": 0.0207,
+              "r_bruto": -0.38,
+              "r_liquido": -0.36
             }
           ],
-          "total_eur": 2.66,
-          "total_r": 0.093,
+          "total_eur": 3.18,
+          "total_r": 0.1134,
           "fonte": "hyperliquid",
           "sem_dados": []
         }
@@ -1202,14 +1157,14 @@
       "C1R": {
         "setup": "C1R",
         "data_inicio": "2026-11-17",
-        "ultimo_dia_processado": "2026-12-29",
-        "dias_processados": 29,
+        "ultimo_dia_processado": "2026-12-30",
+        "dias_processados": 30,
         "capital_inicial": 5000.0,
-        "equity": 5237.92,
+        "equity": 5218.58,
         "caixa": 5239.18,
-        "pnl_aberto": -1.26,
+        "pnl_aberto": -20.6,
         "nocional_aberto": 4897.14,
-        "retorno_pct": 4.76,
+        "retorno_pct": 4.37,
         "posicoes_abertas": [
           {
             "ativo": "ANET",
@@ -1382,19 +1337,15 @@
           }
         ],
         "hoje": {
-          "sinais_gerados": 69,
-          "sinais_aceites": 2
+          "sinais_gerados": 0,
+          "sinais_aceites": 0
         },
         "hoje_detalhe": {
-          "datas_sinal": [
-            "2026-12-28"
-          ],
-          "datas_entrada": [
-            "2026-12-29"
-          ]
+          "datas_sinal": [],
+          "datas_entrada": []
         },
         "desde_corrida_anterior": {
-          "trades_abertos": 2,
+          "trades_abertos": 0,
           "trades_fechados": 0
         },
         "trades_por_setup": {
@@ -1405,430 +1356,15 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 6.1,
+          "semanas_decorridas": 6.3,
           "semanas_alvo": null,
           "progresso_semanas_pct": null,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
-        "sinais_ultimo_dia": [
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "ABBV",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "ABNB",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "ABT",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "ADP",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "AMD",
-            "decisao": "rejeitado",
-            "motivo": "grupo"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "AMGN",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "AMT",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "AMZN",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "ANET",
-            "decisao": "rejeitado",
-            "motivo": "ativo_ocupado"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "APH",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "APP",
-            "decisao": "rejeitado",
-            "motivo": "grupo"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "AVGO",
-            "decisao": "rejeitado",
-            "motivo": "grupo"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "BRK.B",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "BSX",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "CEG",
-            "decisao": "rejeitado",
-            "motivo": "ativo_ocupado"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "CMCSA",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "CME",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "CMG",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "CRWD",
-            "decisao": "rejeitado",
-            "motivo": "grupo"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "CSCO",
-            "decisao": "rejeitado",
-            "motivo": "ativo_ocupado"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "DHR",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "DIS",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "DUK",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "EQIX",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "GE",
-            "decisao": "aceite",
-            "motivo": null
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "GEV",
-            "decisao": "aceite",
-            "motivo": null
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "HON",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "IBM",
-            "decisao": "rejeitado",
-            "motivo": "grupo"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "ICE",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "ISRG",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "KKR",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "LMT",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "MA",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "MCD",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "MCK",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "META",
-            "decisao": "rejeitado",
-            "motivo": "grupo"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "MMC",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "MO",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "NEE",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "NFLX",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "ORCL",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "PANW",
-            "decisao": "rejeitado",
-            "motivo": "grupo"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "PEP",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "PG",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "PGR",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "PLD",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "PLTR",
-            "decisao": "rejeitado",
-            "motivo": "grupo"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "QQQ",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "REGN",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "RTX",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "SBUX",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "SCHW",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "SO",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "SPGI",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "SPY",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "T",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "TJX",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "TMO",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "TMUS",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "TSLA",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "TXN",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "UPS",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "V",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "VTI",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "VZ",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "WELL",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "XLI",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "XLU",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          },
-          {
-            "data_sinal": "2026-12-28",
-            "ativo": "XLY",
-            "decisao": "rejeitado",
-            "motivo": "max_posicoes"
-          }
-        ],
-        "sinais_ultimo_dia_data": "2026-12-28",
-        "sinais_ultimo_dia_motivo_vazio": null,
+        "sinais_ultimo_dia": [],
+        "sinais_ultimo_dia_data": "2026-12-29",
+        "sinais_ultimo_dia_motivo_vazio": "filtro_spy_abaixo_sma200",
         "ultimo_dia_com_sinais": "2026-12-28",
         "estado": "ativo",
         "sombra": false,
@@ -1837,9 +1373,9 @@
         "entrada": "abertura_D1",
         "entrada_abertura_desde_sinal": "2026-11-23",
         "entra_proxima_abertura": {
-          "data_sinal": "2026-12-29",
-          "data_entrada_prevista": "2026-12-30",
-          "abertura_prevista_utc": "2026-12-30T14:30:00Z",
+          "data_sinal": "2026-12-30",
+          "data_entrada_prevista": "2026-12-31",
+          "abertura_prevista_utc": "2026-12-31T14:30:00Z",
           "abertura_ja_ocorreu": false,
           "estado": "filtro_spy_abaixo_sma200",
           "entrada_estimada_com": "fecho_D",
@@ -1853,9 +1389,9 @@
           "lista_omitidos": 0,
           "nota": "Previsao com o fecho de D como entrada (a abertura de D+1 ainda nao existe). Entrada real a abertura de D+1: nao entra se a abertura for <= stop_ref (fecho_D - 1,5xATR14 de D); stop real = abertura - 1,5xATR14 de D; alvo real = abertura + 2x(abertura - stop). O risco em EUR nao depende da abertura (salvo reducao por posicao maxima ou exposicao). Se um aceite previsto ficar de fora a abertura, a vaga passa ao seguinte da lista que cumpra as regras.",
           "regime_spy": {
-            "data": "2026-12-29",
-            "spy_fecho": 736.27002,
-            "spy_sma200": 737.7784,
+            "data": "2026-12-30",
+            "spy_fecho": 729.60999,
+            "spy_sma200": 738.0813,
             "acima": false
           },
           "drawdown_conta_c_pct": -2.21,
@@ -1866,14 +1402,14 @@
       "C1R-placebo": {
         "setup": "C1R-placebo",
         "data_inicio": "2026-11-17",
-        "ultimo_dia_processado": "2026-12-29",
-        "dias_processados": 29,
+        "ultimo_dia_processado": "2026-12-30",
+        "dias_processados": 30,
         "capital_inicial": 5000.0,
-        "equity": 4848.42,
+        "equity": 4792.8,
         "caixa": 4777.23,
-        "pnl_aberto": 71.19,
+        "pnl_aberto": 15.57,
         "nocional_aberto": 4777.23,
-        "retorno_pct": -3.03,
+        "retorno_pct": -4.14,
         "posicoes_abertas": [
           {
             "ativo": "INTC",
@@ -2037,15 +1573,15 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 6.1,
+          "semanas_decorridas": 6.3,
           "semanas_alvo": null,
           "progresso_semanas_pct": null,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
         "sinais_ultimo_dia": [],
-        "sinais_ultimo_dia_data": "2026-12-28",
-        "sinais_ultimo_dia_motivo_vazio": "sem_sinais",
+        "sinais_ultimo_dia_data": "2026-12-29",
+        "sinais_ultimo_dia_motivo_vazio": "filtro_spy_abaixo_sma200",
         "ultimo_dia_com_sinais": "2026-12-24",
         "estado": "ativo",
         "sombra": true,
@@ -2054,9 +1590,9 @@
         "entrada": "abertura_D1",
         "entrada_abertura_desde_sinal": "2026-11-23",
         "entra_proxima_abertura": {
-          "data_sinal": "2026-12-29",
-          "data_entrada_prevista": "2026-12-30",
-          "abertura_prevista_utc": "2026-12-30T14:30:00Z",
+          "data_sinal": "2026-12-30",
+          "data_entrada_prevista": "2026-12-31",
+          "abertura_prevista_utc": "2026-12-31T14:30:00Z",
           "abertura_ja_ocorreu": false,
           "estado": "filtro_spy_abaixo_sma200",
           "entrada_estimada_com": "fecho_D",
@@ -2070,9 +1606,9 @@
           "lista_omitidos": 0,
           "nota": "Ordem sorteada (seed e dia do sinal), sem sinal; mesmas regras de tamanho do C1R. O motor para ao 3.o aceite ou com as vagas cheias; 'suplente' = entra se um aceite anterior ficar de fora a abertura (abertura <= stop_ref).",
           "regime_spy": {
-            "data": "2026-12-29",
-            "spy_fecho": 736.27002,
-            "spy_sma200": 737.7784,
+            "data": "2026-12-30",
+            "spy_fecho": 729.60999,
+            "spy_sma200": 738.0813,
             "acima": false
           },
           "drawdown_conta_c_pct": -2.21,
@@ -2084,18 +1620,18 @@
     "conta_c": {
       "capital_inicial": 5000.0,
       "caixa": 5226.69,
-      "equity": 5225.42,
+      "equity": 5206.08,
       "pnl_c1": -12.49,
-      "pnl_c1r": 237.92,
+      "pnl_c1r": 218.58,
       "nocional_aberto": 4897.14,
       "drawdown_pct": -2.21,
       "drawdown_limite_pct": 15.0,
       "paragem": false
     },
     "filtro_regime_spy": {
-      "data": "2026-12-29",
-      "spy_fecho": 736.27002,
-      "spy_sma200": 737.7784,
+      "data": "2026-12-30",
+      "spy_fecho": 729.60999,
+      "spy_sma200": 738.0813,
       "acima": false
     },
     "avaliacao_c1r": {
@@ -2113,8 +1649,8 @@
     }
   },
   "recolha": {
-    "ultima_corrida": "2026-12-30T05:30:12Z",
-    "fim": "2026-12-30T05:50:48Z",
+    "ultima_corrida": "2026-12-31T05:30:12Z",
+    "fim": "2026-12-31T05:50:49Z",
     "estado": "concluida",
     "modo": "incremental",
     "correu_hoje": true,
