@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T06:30:12Z",
+  "generated_at": "2027-01-02T06:30:12Z",
   "host": "nox-server",
   "versoes": {
     "forward": "841809404e814dc4",
@@ -10,16 +10,16 @@
     "forward_rotulo": "v3"
   },
   "regime": {
-    "data": "2026-12-31",
+    "data": "2027-01-01",
     "btc_vs_sma50": "abaixo",
     "btc_vs_sma200": "abaixo",
-    "var_20d_pct": 5.11,
-    "atr_pct": 5.22,
-    "tendencia": "lateral",
+    "var_20d_pct": -0.59,
+    "atr_pct": 5.45,
+    "tendencia": "descida",
     "volatilidade": "alta"
   },
   "forward_ran": {
-    "ultima_corrida": "2027-01-01T06:15:12Z",
+    "ultima_corrida": "2027-01-02T06:15:12Z",
     "estado": "ok",
     "origem": "systemd",
     "correu_hoje": true
@@ -170,9 +170,9 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 6.9,
+          "semanas_decorridas": 7.0,
           "semanas_alvo": 8,
-          "progresso_semanas_pct": 85.7,
+          "progresso_semanas_pct": 87.5,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
@@ -183,8 +183,8 @@
       "B": {
         "setup": "B2",
         "data_inicio": "2026-11-14",
-        "ultimo_dia_processado": "2026-12-31",
-        "dias_processados": 48,
+        "ultimo_dia_processado": "2027-01-01",
+        "dias_processados": 49,
         "capital_inicial": 3000.0,
         "equity": 3000.0,
         "caixa": 3000.0,
@@ -223,17 +223,17 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 6.9,
+          "semanas_decorridas": 7.0,
           "semanas_alvo": 8,
-          "progresso_semanas_pct": 85.7,
+          "progresso_semanas_pct": 87.5,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
         "estado": "ativo",
         "entra_proxima_abertura": {
-          "data_sinal": "2026-12-31",
-          "data_entrada_prevista": "2027-01-01",
-          "abertura_prevista_utc": "2027-01-01T00:00:00Z",
+          "data_sinal": "2027-01-01",
+          "data_entrada_prevista": "2027-01-02",
+          "abertura_prevista_utc": "2027-01-02T00:00:00Z",
           "abertura_ja_ocorreu": true,
           "estado": "sem_candidatos",
           "entrada_estimada_com": "fecho_D",
@@ -257,14 +257,14 @@
       "B-short": {
         "setup": "B3",
         "data_inicio": "2026-11-14",
-        "ultimo_dia_processado": "2026-12-31",
-        "dias_processados": 48,
+        "ultimo_dia_processado": "2027-01-01",
+        "dias_processados": 49,
         "capital_inicial": 3000.0,
-        "equity": 2878.11,
-        "caixa": 2848.13,
-        "pnl_aberto": 29.98,
-        "nocional_aberto": 548.53,
-        "retorno_pct": -4.06,
+        "equity": 2910.04,
+        "caixa": 2847.28,
+        "pnl_aberto": 62.76,
+        "nocional_aberto": 1117.44,
+        "retorno_pct": -3.0,
         "posicoes_abertas": [
           {
             "ativo": "LTC",
@@ -284,6 +284,27 @@
               "var_20d_pct": -10.91,
               "atr_pct": 6.23,
               "tendencia": "descida",
+              "volatilidade": "alta"
+            }
+          },
+          {
+            "ativo": "BTC",
+            "setup": "B3",
+            "direcao": "short",
+            "entrada": 49331.0,
+            "stop": 51932.37,
+            "alvo": 43980.8,
+            "data_sinal": "2026-12-31",
+            "data_entrada": "2027-01-01",
+            "versao": "v3",
+            "versao_id": "841809404e814dc4",
+            "regime_entrada": {
+              "data": "2026-12-31",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": 5.11,
+              "atr_pct": 5.22,
+              "tendencia": "lateral",
               "volatilidade": "alta"
             }
           }
@@ -911,46 +932,63 @@
               "tendencia": "lateral",
               "volatilidade": "alta"
             }
+          },
+          {
+            "data_sinal": "2026-12-31",
+            "ativo": "BTC",
+            "decisao": "aceite",
+            "motivo": null,
+            "regime_entrada": {
+              "data": "2026-12-31",
+              "btc_vs_sma50": "abaixo",
+              "btc_vs_sma200": "abaixo",
+              "var_20d_pct": 5.11,
+              "atr_pct": 5.22,
+              "tendencia": "lateral",
+              "volatilidade": "alta"
+            }
           }
         ],
         "hoje": {
-          "sinais_gerados": 0,
-          "sinais_aceites": 0
+          "sinais_gerados": 1,
+          "sinais_aceites": 1
         },
         "hoje_detalhe": {
-          "datas_sinal": [],
-          "datas_entrada": []
+          "datas_sinal": [
+            "2026-12-31"
+          ],
+          "datas_entrada": [
+            "2027-01-01"
+          ]
         },
         "desde_corrida_anterior": {
-          "trades_abertos": 0,
-          "trades_fechados": 2
+          "trades_abertos": 1,
+          "trades_fechados": 0
         },
         "trades_por_setup": {
           "B3": {
             "fechados": 9,
-            "abertos": 1,
+            "abertos": 2,
             "progresso_trades_pct": 30.0
           }
         },
         "progresso": {
-          "semanas_decorridas": 6.9,
+          "semanas_decorridas": 7.0,
           "semanas_alvo": 8,
-          "progresso_semanas_pct": 85.7,
+          "progresso_semanas_pct": 87.5,
           "trades_alvo_por_setup": 30,
           "criterios_cumpridos": false
         },
         "estado": "ativo",
         "entra_proxima_abertura": {
-          "data_sinal": "2026-12-31",
-          "data_entrada_prevista": "2027-01-01",
-          "abertura_prevista_utc": "2027-01-01T00:00:00Z",
+          "data_sinal": "2027-01-01",
+          "data_entrada_prevista": "2027-01-02",
+          "abertura_prevista_utc": "2027-01-02T00:00:00Z",
           "abertura_ja_ocorreu": true,
           "estado": "com_candidatos",
           "entrada_estimada_com": "fecho_D",
-          "previstos_aceites": [
-            "BTC"
-          ],
-          "n_candidatos": 4,
+          "previstos_aceites": [],
+          "n_candidatos": 3,
           "motivos": {
             "rr_abaixo_2": 3
           },
@@ -962,33 +1000,56 @@
               "ordem": 1,
               "ativo": "BTC",
               "grupo": "cripto_major",
-              "fecho_D": 49331.0,
-              "atr14_D": 2574.352,
-              "vol_usd20": 244630547.48,
-              "entrada_ref": 49331.0,
+              "fecho_D": 47321.1,
+              "atr14_D": 2577.0411,
+              "vol_usd20": 250245851.41,
+              "entrada_ref": 47321.1,
               "stop_ref": 51932.37,
               "alvo_ref": 43980.8,
               "abertura_valida": {
                 "min": 49281.847,
                 "max": 51932.37
               },
-              "stop_previsto": 51932.37,
-              "alvo_previsto": 43980.8,
-              "unidades_estimadas": 0.0115324,
-              "nocional_estimado_eur": 568.9,
-              "risco_eur_estimado": 30.0,
+              "stop_previsto": null,
+              "alvo_previsto": null,
+              "unidades_estimadas": null,
+              "nocional_estimado_eur": null,
+              "risco_eur_estimado": null,
               "reduzido_por": null,
-              "previsto": "aceite",
-              "motivo": null
+              "previsto": "rejeitado",
+              "motivo": "rr_abaixo_2"
             },
             {
               "ordem": 2,
+              "ativo": "ETH",
+              "grupo": "cripto_major",
+              "fecho_D": 1548.52,
+              "atr14_D": 86.043605,
+              "vol_usd20": 65949704.59,
+              "entrada_ref": 1548.52,
+              "stop_ref": 1666.0689,
+              "alvo_ref": 1358.81,
+              "abertura_valida": {
+                "min": 1563.6493,
+                "max": 1666.0689
+              },
+              "stop_previsto": null,
+              "alvo_previsto": null,
+              "unidades_estimadas": null,
+              "nocional_estimado_eur": null,
+              "risco_eur_estimado": null,
+              "reduzido_por": null,
+              "previsto": "rejeitado",
+              "motivo": "rr_abaixo_2"
+            },
+            {
+              "ordem": 3,
               "ativo": "SOL",
               "grupo": "cripto_major",
-              "fecho_D": 59.72,
-              "atr14_D": 3.3648367,
-              "vol_usd20": 21723193.79,
-              "entrada_ref": 59.72,
+              "fecho_D": 58.58,
+              "atr14_D": 3.3344912,
+              "vol_usd20": 21895293.21,
+              "entrada_ref": 58.58,
               "stop_ref": 63.30495,
               "alvo_ref": 54.15,
               "abertura_valida": {
@@ -1003,61 +1064,15 @@
               "reduzido_por": null,
               "previsto": "rejeitado",
               "motivo": "rr_abaixo_2"
-            },
-            {
-              "ordem": 3,
-              "ativo": "NEAR",
-              "grupo": "cripto_l1",
-              "fecho_D": 2.4997,
-              "atr14_D": 0.20700516,
-              "vol_usd20": 5636502.19,
-              "entrada_ref": 2.4997,
-              "stop_ref": 2.7133995,
-              "alvo_ref": 2.1768,
-              "abertura_valida": {
-                "min": 2.534533,
-                "max": 2.7133995
-              },
-              "stop_previsto": null,
-              "alvo_previsto": null,
-              "unidades_estimadas": null,
-              "nocional_estimado_eur": null,
-              "risco_eur_estimado": null,
-              "reduzido_por": null,
-              "previsto": "rejeitado",
-              "motivo": "rr_abaixo_2"
-            },
-            {
-              "ordem": 4,
-              "ativo": "TAO",
-              "grupo": "cripto_ia",
-              "fecho_D": 152.5,
-              "atr14_D": 13.461255,
-              "vol_usd20": 5519625.3,
-              "entrada_ref": 152.5,
-              "stop_ref": 191.77038,
-              "alvo_ref": 144.334,
-              "abertura_valida": {
-                "min": 175.95825,
-                "max": 191.77038
-              },
-              "stop_previsto": null,
-              "alvo_previsto": null,
-              "unidades_estimadas": null,
-              "nocional_estimado_eur": null,
-              "risco_eur_estimado": null,
-              "reduzido_por": null,
-              "previsto": "rejeitado",
-              "motivo": "rr_abaixo_2"
             }
           ],
           "lista_omitidos": 0,
           "nota": "Entrada a abertura de D+1 (00:00 UTC), ja ocorrida a hora do export; o forward regista-a na corrida seguinte. Previsao com o fecho de D como entrada. So entra se a abertura real ficar dentro de abertura_valida (risco > 0 e alvo a >= 2R); stop e alvo sao os da regra do setup e nao dependem da abertura.",
-          "capital_base_eur": 2848.13,
+          "capital_base_eur": 2847.28,
           "risco_por_trade_eur": 30.0,
-          "posicoes_abertas_n": 1,
-          "nocional_aberto_eur": 548.53,
-          "vagas_livres": 3
+          "posicoes_abertas_n": 2,
+          "nocional_aberto_eur": 1117.44,
+          "vagas_livres": 2
         },
         "a_aguardar": null,
         "funding": {
@@ -1159,12 +1174,12 @@
               "estado": "aberta",
               "data_entrada": "2026-12-24",
               "data_saida": null,
-              "horas": 198,
-              "horas_com_taxa": 198,
-              "funding_eur": 1.0546,
-              "funding_r": 0.0352,
-              "r_bruto": 0.946,
-              "r_liquido": 0.981
+              "horas": 222,
+              "horas_com_taxa": 222,
+              "funding_eur": 1.2191,
+              "funding_r": 0.0406,
+              "r_bruto": 1.266,
+              "r_liquido": 1.307
             },
             {
               "ativo": "BTC",
@@ -1191,10 +1206,23 @@
               "funding_r": 0.0252,
               "r_bruto": -1.087,
               "r_liquido": -1.061
+            },
+            {
+              "ativo": "BTC",
+              "moeda_hyperliquid": "BTC",
+              "estado": "aberta",
+              "data_entrada": "2027-01-01",
+              "data_saida": null,
+              "horas": 30,
+              "horas_com_taxa": 30,
+              "funding_eur": 0.1071,
+              "funding_r": 0.0036,
+              "r_bruto": 0.717,
+              "r_liquido": 0.72
             }
           ],
-          "total_eur": 3.58,
-          "total_r": 0.1283,
+          "total_eur": 3.85,
+          "total_r": 0.1373,
           "fonte": "hyperliquid",
           "sem_dados": []
         }
@@ -1397,7 +1425,7 @@
         },
         "desde_corrida_anterior": {
           "trades_abertos": 0,
-          "trades_fechados": 1
+          "trades_fechados": 0
         },
         "trades_por_setup": {
           "C1R": {
@@ -1407,7 +1435,7 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 6.4,
+          "semanas_decorridas": 6.6,
           "semanas_alvo": null,
           "progresso_semanas_pct": null,
           "trades_alvo_por_setup": 30,
@@ -1618,7 +1646,7 @@
         },
         "desde_corrida_anterior": {
           "trades_abertos": 0,
-          "trades_fechados": 2
+          "trades_fechados": 0
         },
         "trades_por_setup": {
           "C1R-placebo": {
@@ -1628,7 +1656,7 @@
           }
         },
         "progresso": {
-          "semanas_decorridas": 6.4,
+          "semanas_decorridas": 6.6,
           "semanas_alvo": null,
           "progresso_semanas_pct": null,
           "trades_alvo_por_setup": 30,
@@ -1704,8 +1732,8 @@
     }
   },
   "recolha": {
-    "ultima_corrida": "2027-01-01T05:30:12Z",
-    "fim": "2027-01-01T05:50:49Z",
+    "ultima_corrida": "2027-01-02T05:30:12Z",
+    "fim": "2027-01-02T05:50:49Z",
     "estado": "concluida",
     "modo": "incremental",
     "correu_hoje": true,
